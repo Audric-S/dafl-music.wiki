@@ -11,9 +11,15 @@ Format suggéré :
 
 ### Lucas
 
-* **Réalisation des maquettes version finale** (*10h*) : nouvelle identité graphique plus sombre et moderne.
-* **Document présentation du projet** (*2h*) : users stories, correction des fautes d'ortographe, rédaction des paragrahes sur le visuel et le conept de l'application.
-* **Recherches sur langage Kotlin & Flutter** (*1h*) 
+* **Réalisation des maquettes version finale** (*10h*) : 
+	nouvelle identité graphique plus sombre et moderne. Toutes les pages de l'application ont été finies pour pouvoir 
+	commencer le plus vite possible le code.
+* **Document présentation du projet** (*3h*) : 
+	users stories, correction des fautes d'ortographe, rédaction des paragrahes sur le visuel et le concept de l'application
+	comme le "like" et le "match".
+* **Recherches sur langage Kotlin & lutter** (*1h*)
+
+* **Elaboration du backlog** (*3h*)
 
 ### Félix
 
