@@ -67,7 +67,7 @@ Format suggéré :
 * **Elaboration du Backlog (3h) :** J'ai écris et priorisé des Users stories clients afin d'élaborer le backlog produit.
 
 
-### **Recherches (2h):**
+#### **Recherches (2h):**
 
 ##### **Languages :** 
 
