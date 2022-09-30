@@ -23,18 +23,22 @@ Format suggéré :
 
 ### Félix
 
-* **Création et configuration basique du repo** (*30min*)
 * **Recherches sur les langages à utiliser** (*5h*) : choix de Flutter (compte-rendu plus détaillé disponible sur demande)
 * **Ecriture du dossier de présentation générale** (*6h*) : génèse, diagramme pieuvre, intro et conclusion, rédactions communes de certains paragraphes
-* **Elaboration du backlog** (*3h*)
 
 ### Audric
 
-* **Recherches du language (2h):** J'ai recherché le language le plus otpimisé et qui répondait le plus à nos besoins.
+**Recherches du language (2h):** J'ai recherché le language le plus otpimisé et qui répondait le plus à nos besoins.
 
-* **Rédaction dossier (4h) :** J'ai participé à l'élaboration du dossier de présentation du projet DaflMusic. Ce dossier présenté le projet globalement ainsi que l'organisation de notre équipe. 
+**Rédaction dossier (4h) :** J'ai participé à l'élaboration du dossier de présentation du projet DaflMusic. Ce dossier présenté le projet globalement ainsi que l'organisation de notre équipe. 
 
-* **Elaboration du Backlog (3h) :** J'ai participé à l'élaboration du backlog en créant les users stories client.
+**Elaboration du Backlog (3h) :** J'ai participé à l'élaboration du backlog en créant les users stories client.
+
+### Dorian
+
+**Ecriture du dossier de présentation générale (4h) : ** avec mon équipe nous avons corrigé le compte rendu et rajouté des schémas et des explications pour avoir un compte rendu le plus complet possible
+
+**Elaboration du Backlog (3h) : ** J'ai aussi participé à l'élaboration du backlog en écrivant certain users stories et organisant les post-its
 
 
 ## Sprint 1 : 30/09 - 07/10
