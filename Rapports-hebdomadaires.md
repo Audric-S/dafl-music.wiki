@@ -26,4 +26,13 @@ Format suggéré :
 * **Recherches sur les langages à utiliser** (*5h*) : choix de Flutter (compte-rendu plus détaillé disponible sur demande)
 * **Ecriture du dossier de présentation générale** (*6h*) : génèse, diagramme pieuvre, intro et conclusion, rédactions communes de certains paragraphes
 
+### Audric
+
+**Recherches du language (2h):** J'ai recherché le language le plus otpimisé et qui répondait le plus à nos besoins.
+
+**Rédaction dossier (4h) :** J'ai participé à l'élaboration du dossier de présentation du projet DaflMusic. Ce dossier présenté le projet globalement ainsi que l'organisation de notre équipe. 
+
+**Elaboration du Backlog (3h) :** J'ai participé à l'élaboration du backlog en créant les users stories client.
+
+
 ## Sprint 1 : 30/09 - 07/10
