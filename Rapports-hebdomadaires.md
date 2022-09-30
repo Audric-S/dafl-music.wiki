@@ -36,9 +36,9 @@ Format suggéré :
 
 ### Dorian
 
-* **Ecriture du dossier de présentation générale (4h) : ** avec mon équipe nous avons corrigé le compte rendu et rajouté des schémas et des explications pour avoir un compte rendu le plus complet possible
+* Ecriture du dossier de présentation générale (4h) :  avec mon équipe nous avons corrigé le compte rendu et rajouté des schémas et des explications pour avoir un compte rendu le plus complet possible
 
-* **Elaboration du Backlog (3h) : ** J'ai aussi participé à l'élaboration du backlog en écrivant certain users stories et organisant les post-its
+* Elaboration du Backlog (3h) :  J'ai aussi participé à l'élaboration du backlog en écrivant certain users stories et organisant les post-its
 
 
 ## Sprint 1 : 30/09 - 07/10
