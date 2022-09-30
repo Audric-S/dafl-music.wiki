@@ -12,6 +12,8 @@ Mis en place du **Backlog**
 
 Modification du **Backlog** -> révision des estimations, ajout des démos dans les Users Stories
 
+Réalisation de diagrammes (séquence, classe, cas utilisations)
+
 Mise en place du **système de like** : Swipe gauche/droite -> visuel page principale
 
 Gestion de la **création de compte** : Inscription = nom utilisateur + mdp, stocker information
