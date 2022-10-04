@@ -18,4 +18,12 @@ Mise en place du **système de like** : Swipe gauche/droite -> visuel page princ
 
 Gestion de la **création de compte** : Inscription = nom utilisateur + mdp, stocker information
 
+Réalisation gestion projet :
+
+* WBS
+* Pertt temps
+* Pertt charges
+* Gantt
+
+
 
