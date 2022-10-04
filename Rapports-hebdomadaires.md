@@ -91,7 +91,7 @@ Multiplateformes :
 | Xamarin | React Native | Flutter | 
 
 
-### Choix effectué :
+##### Choix effectué :
 
 **Flutter :**
 
@@ -116,4 +116,11 @@ Multiplateformes :
 
 
 
-## Sprint 1 : 30/09 - 07/10
+## Sprint 1 : 30/09 - 14/10
+
+
+### Audric
+---
+
+* **Travail sur la gestion de projet :** J'ai travaillé sur l'élaboration du WBS. J'ai premièrement mis en forme de tâches plus précises les users stories du **Backlog**. Le découpage à permis de trouver plus facilement une estimation du temps. J'ai ensuite mis toutes ces tâches sous forme de diagramme WBS.
+
