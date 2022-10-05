@@ -11,3 +11,17 @@
 ---
 
 * **Travail sur la réflexion de la conception :** J'ai réfléchi à la future architecture simplifiée des différentes parties de notre application. J'ai fait une [représentation](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/master/Documentation/Images/Repr%C3%A9sentation%20archi.png) pour pouvoir l'expliquer.
+
+	* Le modèle est composé de nos classes et autres en Dart/Flutter.
+    
+    * La base de données (en PostgreSQL) sert pour toutes les informations à conserver : tous les likes, les informations des comptes utilisateurs, les messages.
+
+	* Le service web servira à traiter les informations en direct donc trier les localisations et envoyer à chaque utilisateur la liste des profils qu'il peut voir.
+    
+    * La CI/CD est pour nos tests.
+    
+    * L'API Web Spotify sera pour récupérer les musiques en direct.
+    
+    * L'ORM fera les requêtes vers la base de données, il y a des outils à utiliser en Dart pour le faire.
+    
+    * L'image Docker sera celle sur Code#0 (il faut apprendre à s'en servir).
