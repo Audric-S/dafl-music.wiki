@@ -10,6 +10,8 @@
 
 ---
 
+* **Travail sur la gestion de projet :** Réalisation du PERT.
+
 * **Travail sur la réflexion de la conception :** J'ai réfléchi à la future architecture simplifiée des différentes parties de notre application. J'ai fait une [représentation](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/master/Documentation/Images/Repr%C3%A9sentation%20archi.png) pour pouvoir l'expliquer.
 
 	* Le modèle est composé de nos classes et autres en Dart/Flutter.
