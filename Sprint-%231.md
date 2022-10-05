@@ -8,7 +8,6 @@
 
 ## Félix
 
----
 
 * **Travail sur la gestion de projet :** Réalisation du PERT.
 
