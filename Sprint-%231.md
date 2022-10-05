@@ -25,3 +25,10 @@
     * L'ORM fera les requêtes vers la base de données, il y a des outils à utiliser en Dart pour le faire.
     
     * L'image Docker sera celle sur Code#0 (il faut apprendre à s'en servir).
+    
+### Dorian
+
+---
+
+* **Création de ticket et organisation du Kanban :** J'ai écrit les différents tickets sur Code first pour pouvoir organiser le Kanban, puis nous les avons modifié avec les nouvelles informations du Kanban que Félix et Audric ont changés. J'ai ensuite organiser ces tickets dans le Kanban dans les différentes sections que propose ce tableau.
+
