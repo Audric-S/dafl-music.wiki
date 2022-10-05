@@ -1,12 +1,12 @@
-## Sprint 1 : 30/09 - 14/10
+# Sprint 1 : 30/09 - 14/10
 
 
-### Audric
+## Audric
 ---
 
 * **Travail sur la gestion de projet :** J'ai travaillé sur l'élaboration du WBS. J'ai mis en forme des tâches plus précises à partir des users stories du **Backlog**. Le découpage à permis de trouver plus facilement une estimation du temps. J'ai ensuite mis toutes ces tâches sous forme de diagramme WBS. Voici la liste des tâches : https://docs.google.com/spreadsheets/d/1o1EDNBiHa7J4rkEH6tZk9IvwduC9VrGYJXL_cNzbzns/edit#gid=0
 
-### Félix
+## Félix
 
 ---
 
@@ -36,7 +36,7 @@
     
     * [Comment créer une base de données PostegreSQL dans une image Docker](https://hub.docker.com/_/postgres) : il faudra d'abord comprendre un peu mieux comment marche Docker je pense
     
-### Dorian
+## Dorian
 
 ---
 
