@@ -6,7 +6,16 @@
 
 * **Travail sur la gestion de projet :** J'ai travaillé sur l'élaboration du WBS. J'ai mis en forme des tâches plus précises à partir des users stories du **Backlog**. Le découpage à permis de trouver plus facilement une estimation du temps. J'ai ensuite mis toutes ces tâches sous forme de diagramme WBS. Voici la liste des tâches : https://docs.google.com/spreadsheets/d/1o1EDNBiHa7J4rkEH6tZk9IvwduC9VrGYJXL_cNzbzns/edit#gid=0
 
+* **Docker :** 
+
+Gère des conteneurs logiciels afin de virtualiser des environnement linux sur une machine.
+
+* Les contenaurs utilise l'OS de la machine -> plus performant qu'une VM qui elle a son propre OS
+* Image docker = template de conteneur contenant des librairies et fichiers de configurations pré-installés 
+
+
 ## Félix
+---
 
 
 * **Travail sur la gestion de projet :** Réalisation du PERT.
