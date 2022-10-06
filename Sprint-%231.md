@@ -10,7 +10,7 @@
 
 Gère des conteneurs logiciels afin de virtualiser des environnement linux sur une machine.
 
-* Les contenaurs utilise l'OS de la machine -> plus performant qu'une VM qui elle a son propre OS
+* Les conteneurs utilisent l'OS de la machine -> plus performant qu'une VM qui elle a son propre OS
 * Image docker = template de conteneur contenant des librairies et fichiers de configurations pré-installés 
 
 
