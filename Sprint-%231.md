@@ -51,3 +51,5 @@ Gère des conteneurs logiciels afin de virtualiser des environnement linux sur u
 * **Création de ticket et organisation du Kanban :** J'ai écrit les différents tickets sur Code first pour pouvoir organiser le Kanban, puis nous les avons modifié avec les nouvelles informations du Kanban que Félix et Audric ont changés. J'ai ensuite organiser ces tickets dans le Kanban dans les différentes sections que propose ce tableau.
 
 * **Modification du backlog grâce aux taches du WBS :** J'ai réecrit le backlog dans un tableau Exel et j'ai rajouté et enlenvé des tâches en fonction du WBS réalisé par Félix.
+
+* **Réalisation du Gantt :** J'ai réalisé le Gantt du projet grâce aux dates et aux tâches du WBS. J'ai réalisé ça grâce à l'application Gantt Project, puis j'ai exporté le résultat en PDF en en PNG.
