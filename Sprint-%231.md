@@ -15,10 +15,9 @@ Gère des conteneurs logiciels afin de virtualiser des environnement linux sur u
 
 
 ## Félix
----
 
 
-* **Travail sur la gestion de projet :** Réalisation du PERT.
+* **Travail sur la gestion de projet :** Réalisation du PERT et sa description, de la description de WBS, de l'estimation des tâches et de la durée globale.
 
 * **Travail sur la réflexion de la conception :** J'ai réfléchi à la future architecture simplifiée des différentes parties de notre application. J'ai fait une [représentation](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/master/Documentation/Images/Repr%C3%A9sentation%20archi.png) pour pouvoir l'expliquer.
 
