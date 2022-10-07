@@ -1,0 +1,1 @@
+Projet réalisé par L.Delanier - D.Hodin - F.Mielcarek - A.Sabatier dans le contexte de la SAÉ 3.01 pour le B.U.T Informatique de Clermont-Ferrand.
