@@ -52,3 +52,12 @@ Gère des conteneurs logiciels afin de virtualiser des environnement linux sur u
 * **Modification du backlog grâce aux taches du WBS :** J'ai réecrit le backlog dans un tableau Exel et j'ai rajouté et enlenvé des tâches en fonction du WBS réalisé par Félix.
 
 * **Réalisation du Gantt :** J'ai réalisé le Gantt du projet grâce aux dates et aux tâches du WBS. J'ai réalisé ça grâce à l'application Gantt Project, puis j'ai exporté le résultat en PDF en en PNG.
+
+
+## Lucas
+---
+
+* **Redaction dossier :** Rédaction de la partie sur les indicateurs de projets
+
+* **Réalisation des premieres pages de connexion en flutter :** Page de connexion, inscription et la page d'acceuil finalisé
+* **Création de la branche pour travailler sur les vues :** création de la branche et configuration d'android studio pour push
