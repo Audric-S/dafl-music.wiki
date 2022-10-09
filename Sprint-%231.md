@@ -60,5 +60,9 @@ Gère des conteneurs logiciels afin de virtualiser des environnement linux sur u
 * **Redaction dossier :** Rédaction de la partie sur les indicateurs de projets
 
 * **Réalisation des premieres pages de connexion en flutter :** Page de connexion, inscription et la page d'acceuil finalisé
+
 * **Création de la branche pour travailler sur les vues :** création de la branche et configuration d'android studio pour push
+
 * **Recherche sur la navigation etre les pages et boutons flutter:** j'ai regardé des tutos et appliqué sur ma brranche pour pouvoir naviguer entre les vues "mainpage" connexion et inscription et ajoutt d'une animation au click sur les boutons de validation
+
+* **Ajout de la navbar** j'utilise les widgets fourni par google pour faire une navbar fonctionnel avec des icons personnalisés
