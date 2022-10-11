@@ -3,17 +3,27 @@ classDiagram
     Manager -- User
 
     class User{
-        -Id : int
+        - idDafl : int
+        - usernameDafl : string
+        - nameDafl : string
+        - passwDafl : string
+        - usernameAPI : string
+        - passwAPI : string
+        
+        +like(liked : User)
+        +chat(recipient : User, content : String)
     }
     
     class Conversation{
-
+      - messages : List<Message>;
     }
+    
     class Message{
-    
+    	- sender : User
+        - content : string
     }
     
-    class IPersistenceMgr{
+    class IPersistenceManager{
     	<<interface>>
     }
     
@@ -31,21 +41,27 @@ classDiagram
     }
     
     
-    class LinkAccCache{
+    class ApiManager{
+    	
+    }
+    
+    class DataBaseManager{
     	
     }
     
     
     
-    User -- Conversation
+    User "firstUser" -- "secondUser" Conversation
     Conversation -- User
     Conversation o-- Message
     
-    Manager -- IPersistenceMgr
-	Manager -- LinkAccCache
+    Manager -- DataBaseManager
+	Manager -- ApiManager
+    
+    DataBaseManager -- IPersistenceManager
 
-    IPersistenceMgr <|-- DataStub
-    IPersistenceMgr <|-- DataSerializer
-    IPersistenceMgr <|-- DataBaseAccesser
+    IPersistenceManager <|-- DataStub
+    IPersistenceManager <|-- DataSerializer
+    IPersistenceManager <|-- DataBaseAccesser
     
 ```
