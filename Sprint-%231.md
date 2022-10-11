@@ -53,6 +53,8 @@ Gère des conteneurs logiciels afin de virtualiser des environnement linux sur u
 
 * **Réalisation du Gantt :** J'ai réalisé le Gantt du projet grâce aux dates et aux tâches du WBS. J'ai réalisé ça grâce à l'application Gantt Project, puis j'ai exporté le résultat en PDF en en PNG.
 
+* **Recherche sur la liaison Spotify :** J'ai effectué des recherches sur la liaison entre l'API Web Spotify et le Flutter.
+
 
 ## Lucas
 ---
