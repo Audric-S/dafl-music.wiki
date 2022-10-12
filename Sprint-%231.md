@@ -15,7 +15,7 @@ Les conteneurs utilisent l'OS de la machine -> plus performant qu'une VM qui ell
 Image docker = template de conteneur contenant des librairies et fichiers de configurations pré-installés 
 
 
-* Reflexion sur un design pattern Façade, collaboration avec félix pour une [architecture de classe] (https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki) basé sur des Managers qui gèrent leurs propores parties de l'application
+* Reflexion sur un design pattern Façade, collaboration avec félix pour une architecture de classe basée sur des Managers qui gèrent leurs propores parties de l'application
 
 
 ## Félix
