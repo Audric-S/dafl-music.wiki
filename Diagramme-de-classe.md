@@ -32,10 +32,19 @@ classDiagram
     
     class IPersistenceManager{
     	<<interface>>
+        
+        + search(id : String, password : String) : bool
+        + save();
+        + load(id : String, password : String) : User
     }
     
     class DataStub{
-    	
+    	- userDataBase :  List<User>
+        
+        +createUser(String userName, String name, String password) : User
+        +addUserInDatabase(User UsrToAdd)
+        +load(String id, String password) : User
+        +search(String? id, String? password) : bool
     }
     
     class DataSerializer{
@@ -153,3 +162,39 @@ id : L'identifiant unique de l'utilisateur
 password : Le mot de passe de l'utilisateur 
 pers : Sous Manager de DataBaseManager qui gère la base de données
 ````
+
+
+---
+
+
+### IPersistenceManager :
+
+Classe **IPersistenceManager** : Interface permettant d'implémenter plusieurs façons d'accéder à la base de données. 
+
+**Méthodes :**
+
+```
+search(String id, String password) : Cherche si un utilisateur est dans la base de données. Effectue sa recherche avec l'id et le password d'un utilisateur.
+save() : Enregistre les données d'un utilisateur dans la base de données.
+load(String id, String password) : Charge les données de l'utilisateur en les cherchant dans la base de données avec son id et son password.
+```
+
+---
+
+
+### StubPersistence :  
+
+Classe implémentant les fonctions de IPersistenceManager. Simule une fausse base de données (liste d'utilisateurs) stockant des utilisateurs. 
+
+**Attributs :**
+
+userDataBase : Stocke les utilisateurs
+
+**Méthodes :**
+
+```
+createUser(String userName, String name, String password) : Instancie un utilisateur avec ses données (name, username, password) et le retourne
+addUserInDatabase(User UsrToAdd) : Ajoute un utilisateur dans la liste d'utilisateur
+load(String id, String password) : Crée des utilisateurs dont un utilisateur courant avec un id et un password donné en paramètre et les ajoute dans la liste
+bool search(String id, String password) : Cherche un utilisateur dans la liste et retourne vrai si il existe
+```
