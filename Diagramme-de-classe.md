@@ -188,7 +188,11 @@ Classe implémentant les fonctions de IPersistenceManager. Simule une fausse bas
 
 **Attributs :**
 
+
+```
 userDataBase : Stocke les utilisateurs
+```
+
 
 **Méthodes :**
 
