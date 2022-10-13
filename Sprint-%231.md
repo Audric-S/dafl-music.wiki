@@ -18,6 +18,9 @@ Image docker = template de conteneur contenant des librairies et fichiers de con
 * Reflexion sur un design pattern Façade, collaboration avec félix pour une architecture de classe basée sur des Managers qui gèrent leurs propores parties de l'application
 
 
+* Elaboration du diagramme de [classe](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Diagramme-de-classe) avec description des classe connus
+
+
 ## Félix
 
 
