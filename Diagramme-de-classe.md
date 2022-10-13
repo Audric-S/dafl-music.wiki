@@ -48,7 +48,10 @@ classDiagram
     }
     
     class DataBaseManager{
-    	
+    	- cache : File
+        - id : String
+        - password : String
+        - pers : IPersistenceManager
     }
     
     
@@ -76,15 +79,14 @@ Classe modélisant un utilisateur de l'application.
 
 **Attributs :**
 
-````
- * idDafl : ID unique permettant d'identifier un utilisateur
- * usernameDafl : Pseudo d'un utilisateur lui permettant de s'authentifier
- * nameDafl : Prénom d'un utilisateur, visible par les autres utilisateurs dans l'application 
- * passwDafl : Mot de passe de l'utilisateur lui permettant de s'authentifier
- * usernameAPI : Pseudo **Spotify** de l'utilisateur lui permettant de s'authentifier à son compte Spotify
- * passwAPI : Mot de passe **Spotify** de l'utilisateur lui permettant de s'authentifier à son compte Spotify
- ````
-
+```
+idDafl : ID unique permettant d'identifier un utilisateur
+usernameDafl : Pseudo d'un utilisateur lui permettant de s'authentifier
+nameDafl : Prénom d'un utilisateur, visible par les autres utilisateurs dans l'application 
+passwDafl : Mot de passe de l'utilisateur lui permettant de s'authentifier
+usernameAPI : Pseudo Spotify de l'utilisateur lui permettant de s'authentifier à son compte Spotify
+passwAPI : Mot de passe Spotify de l'utilisateur lui permettant de s'authentifier à son compte Spotify
+```
 
 ---
 
@@ -96,9 +98,9 @@ Classe modélisant une conversation entre deux utilisateurs.
 **Attributs :**
 
 ````
- * messages : Liste contenant tout les messages de la conversation entre les deux users
- * firstUser : Un des utilisateur concerné par la discussion
- * seconduser : Autre utilisateur concerné par la discussion
+messages : Liste contenant tout les messages de la conversation entre les deux users
+firstUser : Un des utilisateur concerné par la discussion
+seconduser : Autre utilisateur concerné par la discussion
 ````
 
 
@@ -112,6 +114,23 @@ Classe modélisant un message présent dans une discussion.
 **Attributs :**
 
 ````
- * sender : utilisateur qui a envoyé le message
- * content : contenu du message 
+sender : utilisateur qui a envoyé le message
+content : contenu du message 
+````
+
+
+---
+
+
+### DataBaseManager :
+
+Classe **Manager** qui gère l'accès à la base de données. Le Manager fait appel à des sous classes qui gèrent une partie spécifique d'accès à la base de données. 
+
+**Attributs :**
+
+````
+cache : Fichier contenant les logs de l'utilisateur afin qui'il n'ai pas besoin de se reconnecter à chaque fois qu'il démarre l'application.
+id : L'identifiant unique de l'utilisateur 
+password : Le mot de passe de l'utilisateur 
+pers : Sous Manager de DataBaseManager qui gère la base de données
 ````
