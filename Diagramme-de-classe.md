@@ -66,6 +66,8 @@ classDiagram
         - id : String
         - password : String
         - pers : IPersistenceManager
+        
+        +readAccountCacheFile() : User
     }
     
     
@@ -146,7 +148,6 @@ sender : utilisateur qui a envoyé le message
 content : contenu du message 
 ````
 
-
 ---
 
 
@@ -163,6 +164,9 @@ password : Le mot de passe de l'utilisateur
 pers : Sous Manager de DataBaseManager qui gère la base de données
 ````
 
+**Méthodes :**
+
+readAccountCacheFile() : Cherche les logs d'un utilisateur dans un fichier cache et retourne l'utilisateur à qui correspond les logs
 
 ---
 
