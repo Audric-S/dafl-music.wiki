@@ -21,6 +21,8 @@ classDiagram
       - messages : List<Message>
       - firstUser : User
       - secondUser : User
+      
+      +addMessage(User sender,String content)
     }
     
     class Message{
@@ -109,13 +111,18 @@ Classe modélisant une conversation entre deux utilisateurs.
 
 **Attributs :**
 
-````
+```
 messages : Liste contenant tout les messages de la conversation entre les deux users
 firstUser : Un des utilisateur concerné par la discussion
 seconduser : Autre utilisateur concerné par la discussion
-````
+```
+
+**Méthodes :**
 
 
+```
+addMessage(User sender,String content) : Fonction qui ajoute un message dans la conversation
+```
 ---
 
 
