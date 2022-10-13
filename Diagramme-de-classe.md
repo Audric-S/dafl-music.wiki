@@ -9,10 +9,13 @@ classDiagram
         - passwDafl : string
         - usernameAPI : string
         - passwAPI : string
+        - likedUser : Set<User>
+        - conversations : Map<User, Conversation>
         
         +like(liked : User)
         +chat(recipient : User, content : String)
     }
+
     
     class Conversation{
       - messages : List<Message>
@@ -86,6 +89,15 @@ nameDafl : Prénom d'un utilisateur, visible par les autres utilisateurs dans l'
 passwDafl : Mot de passe de l'utilisateur lui permettant de s'authentifier
 usernameAPI : Pseudo Spotify de l'utilisateur lui permettant de s'authentifier à son compte Spotify
 passwAPI : Mot de passe Spotify de l'utilisateur lui permettant de s'authentifier à son compte Spotify
+likedUser : Stocke les utilisateurs que cet utilisateur a liké
+conversations : Stocke les conversations de l'utilisateur
+```
+
+**Méthodes :**
+
+```
+like(User liked) : Fonction appelé lorsqu'un utilisateur like un autre. Ajoute l'utilisateur liké dans le set likedUser.
+chat(User recipient, String content) : Fonction qui ajoute un message dans la bonne conversation de l'utilisateur
 ```
 
 ---
