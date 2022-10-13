@@ -166,7 +166,9 @@ pers : Sous Manager de DataBaseManager qui gère la base de données
 
 **Méthodes :**
 
+```
 readAccountCacheFile() : Cherche les logs d'un utilisateur dans un fichier cache et retourne l'utilisateur à qui correspond les logs
+```
 
 ---
 
