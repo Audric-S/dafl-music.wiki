@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/JbhdWsT.png" />
+  <img src="https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/raw/branch/master/Documentation/Images/banner.png" />
 </p>
 
 # DAFL Music 🎶
