@@ -1,19 +1,6 @@
-# Rapports hebdomadaires
+# Sprint 0 : 23/09 - 30/09
 
-Format suggéré :
-
-### Prénoms
-
-* **Tache 1** (*durée*) : remarques
-* **Tache 2** (*durée*) : remarques
-
----
-
-## Sprint 0 : 23/09 - 30/09
-
-
-
-### Lucas
+## Lucas
 
 ---
 
@@ -28,10 +15,7 @@ Format suggéré :
 * **Elaboration du backlog** (*3h*)
 
 
-
-
-
-### Félix
+## Félix
 
 ---
 
@@ -39,11 +23,7 @@ Format suggéré :
 * **Ecriture du dossier de présentation générale** (*6h*) : génèse, diagramme pieuvre, intro et conclusion, rédactions communes de certains paragraphes
 
 
-
-
-
-
-### Dorian
+## Dorian
 
 ---
 
@@ -52,11 +32,7 @@ Format suggéré :
 * Elaboration du Backlog (3h) :  J'ai aussi participé à l'élaboration du backlog en écrivant certain users stories et organisant les post-its
 
 
-
-
-
-
-### Audric
+## Audric
 ---
 
 
