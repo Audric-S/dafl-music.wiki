@@ -1,4 +1,6 @@
-![][../Documentation/Images/Frame_4_1.png]
+<p align="center">
+  <img src="https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/master/Documentation/Images/Frame_4_1.png" />
+</p>
 
 
 # DAFL Music 🎶
