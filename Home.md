@@ -7,7 +7,7 @@ Bienvenue sur le Wiki du projet DAFL Music. Vous y retrouverez toute la document
 
 ## Le contexte
 
-Ce projet est un travail universitaire pour la deuxième année du B.U.T Informatique de Clermont-Ferrand. Il correspond au travail demandé pour la SAE 3.01, nous disposons de 120 heures théoriques pour le réaliser. Nous travaillons en méthode agile, un scrum adapté à notre contexte de travail universitaire.
+Ce projet est un travail universitaire pour la deuxième année du B.U.T Informatique de Clermont-Ferrand. Il correspond au travail demandé pour la SAE 3.01, nous disposons de 480 heures théoriques pour le réaliser. Nous travaillons en méthode agile, un scrum adapté à notre contexte de travail universitaire.
 
 ## L'équipe
 
