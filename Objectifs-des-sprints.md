@@ -26,4 +26,15 @@ Réalisation gestion projet :
 * Gantt
 
 
+### <u> Sprint 2 : </u>
 
+* Argumenter choix **BD**
+* Modifier les classes **Manager**
+* Refaire backlog (durée + prioriser sur 100)
+* Authentification fonctionnelle (10h)
+* Gestion cryptage mdp (10h)
+* Lier compte Spotify -> Dafl (10h)
+* Vues (message + Page profil) (10h)
+* /!\ Soutenance (10h)
+
+Reunion -> Mercredi 26 16h30
