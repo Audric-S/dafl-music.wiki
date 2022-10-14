@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://imgur.com/a/JYCtuUu" />
+  <img src="https://imgur.com/JbhdWsT" />
 </p>
 
 # DAFL Music 🎶
