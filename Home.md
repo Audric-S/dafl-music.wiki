@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://codefirst.iut.uca.fr/git/avatars/b70c770845402387bbbe91266fb0d619?size=420" />
+  <img src="https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/Modele_felix/Documentation/Images/Frame_4_1.png" />
 </p>
 
 # DAFL Music 🎶
