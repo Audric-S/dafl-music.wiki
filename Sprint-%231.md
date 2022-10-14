@@ -49,6 +49,12 @@ Image docker = template de conteneur contenant des librairies et fichiers de con
     * [Package permettant de faire des requêtes HTTP](https://blogs.infinitesquare.com/posts/mobile/faire-des-requetes-http-dans-vos-applications-flutter) : c'est une présentation de comment utiliser le package avec un exemple, ça nous servira pour le service web qu'on va créer pour gérer les localisations
     
     * [Comment créer une base de données PostegreSQL dans une image Docker](https://hub.docker.com/_/postgres) : il faudra d'abord comprendre un peu mieux comment marche Docker je pense
+
+* **Début du développement des classes :** J'ai créé les classes *User*, *Conversation*, *Message* et les ai testé en faisant converser et en affichant la conversation entre des *User*. Par la suite je me suis rendu compte que ma façon de concevoir le programme était mauvaise : je me plaçais dans le cas où je devais gérer tous les *User* alors qu'en réalité l'application ne doit en gérer qu'un.
+
+* **Réflexion sur les différentes parties de l'application Flutter en elle-même :** définition de ce qui allait vraiment composer notre application. Cela ne portais pas vraiment sur la base de données, l'API, ... mais plutôt sur les différentes classes et/où interfaces dont nous allions avoir besoin (voir diagramme de classes).
+
+* **Renseignement sur fonctionnement de l'API Spotify :** ajout requêtes http, création d'un projet API Spotify.
     
 ## Dorian
 
