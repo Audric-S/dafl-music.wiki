@@ -1,7 +1,6 @@
 <p align="center">
   <img src="https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/master/Documentation/Images/Frame_4_1.png" />
 </p>
-[[https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/branch/master/Documentation/Images/Frame_4_1.png|alt=octocat]]
 
 # DAFL Music 🎶
 Bienvenue sur le Wiki du projet DAFL Music. Vous y retrouverez toute la documentation affiliée.
