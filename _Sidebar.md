@@ -1,8 +1,15 @@
-# Liste des compte-rendus des sprints
+# Sprints
+## Objectifs des sprints
+
+* [objectifs](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Objectifs-des-sprints)
+
+## Liste des compte-rendus des sprints
 
 * [Sprint 0](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%230)
 
 * [Sprint 1](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%231)
+
+* [sprint2](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%232)
 
 
 # Diagrammes
