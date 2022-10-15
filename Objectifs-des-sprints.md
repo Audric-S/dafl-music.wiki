@@ -2,39 +2,40 @@
 
 ### <u> Sprint 0 : </u>
 
-Recherche du **language** prochainement utilisé
+- [X] Recherche du **language** prochainement utilisé
 
-Mis en place du **Backlog**
+- [X] Mis en place du **Backlog**
 
-**Initialisation** du repos Code#0
+- [X] **Initialisation** du repos Code#0
 
 ### <u> Sprint 1 : </u>
 
-Modification du **Backlog** -> révision des estimations, ajout des démos dans les Users Stories
+- [X] Modification du **Backlog** -> révision des estimations, ajout des démos dans les Users Stories
 
-Réalisation de diagrammes (séquence, classe, cas utilisations)
+- [ ] Réalisation de diagrammes (séquence, classe, cas utilisations)
 
-Mise en place du **système de like** : Swipe gauche/droite -> visuel page principale
+- [X] Mise en place du **système de like** : Swipe gauche/droite -> visuel page principale
 
-Gestion de la **création de compte** : Inscription = nom utilisateur + mdp, stocker information
+- [ ] Gestion de la **création de compte** : Inscription = nom utilisateur + mdp, stocker information
 
 Réalisation gestion projet :
 
-* WBS
-* Pertt temps
-* Pertt charges
-* Gantt
+* - [X] WBS
+* - [X] Pertt temps
+* - [X] Pertt charges
+* - [X] Gantt
 
 
 ### <u> Sprint 2 : </u>
 
-* Argumenter choix **BD**
-* Modifier les classes **Manager**
-* Refaire backlog (durée + prioriser sur 100)
-* Authentification fonctionnelle (10h)
-* Gestion cryptage mdp (10h)
-* Lier compte Spotify -> Dafl (10h)
-* Vues (message + Page profil) (10h)
-* /!\ Soutenance (10h)
+- [ ] Argumenter le choix de la base de données -> SQL/NoSql ainsi que le SGBD utilisé
+- [ ] Modifier les classes **Manager** -> Supprimer les manager inutile + renommer les classe manager en nom + explicite 
+- [ ] Refaire backlog (durée + prioriser sur 100)
+- [ ] Authentification fonctionnelle (10h) -> récupérer informations saisi par utilisateur + écriture en BD
+- [ ] Gestion cryptage mdp (10h)
+- [ ] Lier compte Spotify -> Dafl (10h)
+- [ ] Vues (message + Page profil) (10h)
+
+/!\ Soutenance (10h)
 
 Reunion -> Mercredi 26 16h30
