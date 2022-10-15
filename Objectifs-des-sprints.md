@@ -36,6 +36,6 @@ Réalisation gestion projet :
 - [ ] Lier compte Spotify -> Dafl (10h)
 - [ ] Vues (message + Page profil) (10h)
 
-/!\ Soutenance (10h)
+**/!\ Soutenance (10h)**
 
 Reunion -> Mercredi 26 16h30
