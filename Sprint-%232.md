@@ -21,3 +21,5 @@
 ## Lucas
 ---
 
+* Documentation pour ajouter des animations (2h) * : J'ai trouvé un outil 'Rive' qui permet de creer des animations et d'en télécharger. Fonctionne avec flutter grace a un package. Ajout animation splash screen et animation recherche de personnes autour de sois pour le moment.
+
