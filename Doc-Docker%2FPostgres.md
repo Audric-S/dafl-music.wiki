@@ -55,6 +55,10 @@ psql -h Ip_Machine_Hôte_Privée -p Container_Port -U postgres
 Pour laisser l'accès depuis l'exterieur (Internet), il faut établir une règle **PAT** du firewall du routeur (box).
 Pour cela, il faut rediriger ce qui arrive sur le port **Host_Port** du routeur vers le port **Host_Port** de la machine hebergeant docker ayant pour IP **Ip_Machine_Hôte**.
 
+
+![](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/raw/branch/master/Documentation/reseauxBd.png)
+
+
 Ainsi les utilisateurs peuvent se connecter à distance en utilisant : 
 
 ```
