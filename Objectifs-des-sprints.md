@@ -30,7 +30,7 @@ Réalisation gestion projet :
 
 - [ ] Argumenter le choix de la base de données -> SQL/NoSql ainsi que le SGBD utilisé
 - [ ] Modifier les classes **Manager** -> Supprimer les manager inutile + renommer les classe manager en nom + explicite 
-- [ ] Refaire backlog (durée + prioriser sur 100)
+- [ ] Refaire backlog (durée + prioriser sur 10)
 - [ ] Authentification fonctionnelle (10h) -> récupérer informations saisi par utilisateur + écriture en BD
 - [ ] Gestion cryptage mdp (10h)
 - [ ] Lier compte Spotify -> Dafl (10h)
