@@ -1,7 +1,7 @@
 # Sprints
 #### Objectifs des sprints :
 
-* [objectifs](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Objectifs-des-sprints)
+* [Objectifs](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Objectifs-des-sprints)
 
 #### Liste des compte-rendus des sprints :
 
