@@ -19,3 +19,5 @@
 # Documentation technique
 
 * [Docker/PostgreSQL](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Doc-Docker%2FPostgres)
+
+* [API Spotify](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Doc-API)
