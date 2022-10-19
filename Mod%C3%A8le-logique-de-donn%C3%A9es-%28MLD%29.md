@@ -6,15 +6,13 @@ erDiagram
         varchat prenom
         varchar tokenSpotify
         numeric age
-        
-        
     }
-    Message {
+    Musique {
         char id
+        
    
     }
     
-erDiagram fill:#00758f
 
 ```
 
