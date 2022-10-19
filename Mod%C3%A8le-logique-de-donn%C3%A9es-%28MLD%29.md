@@ -15,7 +15,7 @@ erDiagram
         
    
     }
-    Utilisateur || Musique
+    Utilisateur || Musique : allows
 
 ```
 
