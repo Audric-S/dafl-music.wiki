@@ -4,12 +4,15 @@ erDiagram
         char id
         varchar nom 
         varchat prenom
+        varchar tokenSpotify
+        numeric age
+        
     }
     Message {
         char id
    
     }
-erDiagram Utilisateur fill:#FFFFFF
+	style Utilisateur fill:#FFFFFF
 
 ```
 
