@@ -15,6 +15,7 @@
 # Diagrammes
 
 * [Diagramme de classe](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Diagramme-de-classe)
+* [Modèle Logique de Données (MLD)](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Mod%C3%A8le-logique-de-donn%C3%A9es-%28MLD%29)
 
 # Documentation technique
 
