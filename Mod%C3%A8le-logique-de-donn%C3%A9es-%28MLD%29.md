@@ -9,7 +9,7 @@ erDiagram
         char id
    
     }
-    Utilisateur fill:#FFFFFF
+erDiagram Utilisateur fill:#FFFFFF
 
 ```
 
