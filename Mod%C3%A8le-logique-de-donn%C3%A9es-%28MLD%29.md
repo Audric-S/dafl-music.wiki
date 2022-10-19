@@ -1,6 +1,6 @@
 ```mermaid
 erDiagram
-    Utilisateur {
+    Utilisateur fill:#FFFFFF{
         char id
         varchar nom 
         varchat prenom
@@ -10,8 +10,7 @@ erDiagram
    
     }
    
-   
-erDiagram fill:#FFFFFF
+
 ```
 
 ---
