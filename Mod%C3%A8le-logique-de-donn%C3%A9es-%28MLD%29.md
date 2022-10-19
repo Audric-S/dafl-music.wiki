@@ -6,9 +6,8 @@ erDiagram
         varchat prenom
     }
     Message {
-        string firstName
-        string lastName
-        int age
+        char id
+   
     }
     
 ```
