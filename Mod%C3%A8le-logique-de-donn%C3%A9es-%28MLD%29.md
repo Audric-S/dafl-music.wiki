@@ -9,6 +9,9 @@ erDiagram
     }
     Musique {
         char id
+        varchar titre
+        varchar artiste
+        varchar album
         
    
     }
