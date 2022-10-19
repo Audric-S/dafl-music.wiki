@@ -5,7 +5,7 @@ erDiagram
         varchar nom 
         varchat prenom
     }
-    PERSON {
+    Message {
         string firstName
         string lastName
         int age
