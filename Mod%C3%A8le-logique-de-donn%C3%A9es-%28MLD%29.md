@@ -1,22 +1,4 @@
-```mermaid
-erDiagram 
-    Utilisateur { 
-        char id 
-        varchar nom 
-        varchat prenom
-        varchar tokenSpotify
-        numeric age
-    }
-    Musique {
-        char id
-        varchar titre
-        varchar artiste
-        varchar album
-        
-   
-    }
-    Utilisateur ||--|{ Musique : contains
-
-```
+# MLD :
+###### Modèle Logique de Données de notre base de données de notre projet DaflMusic
 
 ---
