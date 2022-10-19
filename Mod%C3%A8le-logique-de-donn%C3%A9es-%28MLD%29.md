@@ -1,7 +1,7 @@
 ```mermaid
 erDiagram
-    Utilisateur {
-        char id
+    Utilisateur
+        id: char
         varchar nom 
         varchat prenom
         varchar tokenSpotify
