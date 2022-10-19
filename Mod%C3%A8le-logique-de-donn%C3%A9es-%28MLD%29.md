@@ -1,7 +1,7 @@
 ```mermaid
 erDiagram
-    Utilisateur {
-        char id fill:#00758f
+    Utilisateur { fill:#00758f
+        char id 
         varchar nom 
         varchat prenom
         varchar tokenSpotify
