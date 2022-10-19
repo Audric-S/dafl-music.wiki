@@ -1,9 +1,9 @@
 ```mermaid
 erDiagram
     Utilisateur {
-        char(4) id
-        varchar(30) nom 
-        varchat(30) prenom
+        char id
+        varchar nom 
+        varchat prenom
     }
     PERSON {
         string firstName
