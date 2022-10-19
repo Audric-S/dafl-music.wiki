@@ -15,7 +15,7 @@ erDiagram
         
    
     }
-    Utilisateur || { Musique : contains
+    Utilisateur ||--|{ Musique : contains
 
 ```
 
