@@ -1,6 +1,6 @@
 ```mermaid
 erDiagram
-    Utilisateur{
+    Utilisateur fill:#00758f{
         char id
         varchar nom 
         varchat prenom
