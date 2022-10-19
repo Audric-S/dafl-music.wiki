@@ -12,7 +12,7 @@ erDiagram
         char id
    
     }
-	style Utilisateur fill:#FFFFFF
+	style Utilisateur fill:#00758f
 
 ```
 
