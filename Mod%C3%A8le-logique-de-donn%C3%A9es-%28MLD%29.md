@@ -6,9 +6,9 @@ erDiagram
         varchat prenom
         varchar tokenSpotify
         numeric age
-        fill:#00758f
         
-    }
+        
+    }fill:#00758f
     Message {
         char id
    
