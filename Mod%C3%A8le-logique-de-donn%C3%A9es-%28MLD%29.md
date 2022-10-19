@@ -1,11 +1,12 @@
 ```mermaid
 erDiagram
-    Utilisateur { fill:#00758f
+    Utilisateur { 
         char id 
         varchar nom 
         varchat prenom
         varchar tokenSpotify
         numeric age
+        fill:#00758f
         
     }
     Message {
