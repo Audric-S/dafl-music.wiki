@@ -1,6 +1,6 @@
 ```mermaid
 erDiagram
-    Utilisateur
+    Utilisateur{
         char id
         varchar nom 
         varchat prenom
