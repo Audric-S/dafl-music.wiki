@@ -18,7 +18,7 @@ Pour les requetes HTTP nous utiliserons [un package Flutter](https://pub.dev/pac
 
 Voici le shema propose par la documentation de l'API montrant toutes les etapes entrant dans l'authentification :
 
-![Voir la documentation de l'API](https://https://developer.spotify.com/assets/AuthG_AuthoriztionCode.png)
+![Voir la documentation de l'API](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/src/commit/5ac463ef1a357d51624ca7220689a42dff17f7bd/Documentation/Images/AuthG_AuthoriztionCode.png)
 
 ### Avancee de l'implementation
 
