@@ -10,7 +10,6 @@
 
 
 ## Félix
----
 
 * **Travail sur l'implementation de l'API :** Comprehension du fonctionnement general de l'API, test du spotify_sdk pour une conclusion negative, premiere requetes http vers l'API.
 
