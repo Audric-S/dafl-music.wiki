@@ -26,16 +26,23 @@ Voici le shema propose par la documentation de l'API montrant toutes les etapes 
 
 #### Etape 1
 
-- [x] get client id
-- [ ] set effective redirect uri
+- [x] get client id 
+	* à créer et récup dans dashboard spotify
+- [ ] set effective redirect uri 
+	* attention à bien mettre une uri https
+    * à saisir sur dashboard
+    * trouver moyen de récupérer les données envoyées par Spotify sur l'uri, et de retourner sur l'appli
 - [x] generate state
+	* string aléatoire de 16 caractères à générer dans l'appli
 - [ ] choose scopes
+	* déterminer nos besoins exact
 - [x] open login page in browser
 - [ ] get code and state
 
 #### Etape 2
 
 - [x] get client secret
+	* à créer et récup dans dashboard spotify
 - [ ] get token things
 
 #### Etape 3
