@@ -25,3 +25,6 @@
 
 * **Documentation pour ajouter des animations (2h)** : J'ai trouvé un outil 'Rive' qui permet de creer des animations et d'en télécharger. Fonctionne avec flutter grace a un package. Ajout animation splash screen et animation recherche de personnes autour de sois pour le moment.
 
+* **Avancement des pages** : J'ai ajouté les pages de profil, parametres, préférence musicale et debut de la page message.
+
+* **Rélection de changement du systeme de swipe** : Nous nous sommes rendus compte d'un mal-entendu sur le fnctionnement des swipe par rapport a la "pop up" pour écrire un message. Dorian et moi nous pensions a une pop up automatique apres un like. Cependant Audric et Félix se sont rendus compte que cela pouvait etre dérangeant pour l'expérience utilisateur. Nous avons dont rajouté le swipe et un bouton pour envoyer un message. Cela implique que "ajouter aux discoverys" est maintenant le swipe vers le bas et "envoyer un message" est le swipe vers le haut. 
