@@ -75,3 +75,7 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
 
 * Dans ```android/app/src/main/AndroidManifest.xml```
 	* ajouter le bout de code ```App Links``` fourni par le README du plugin
+    * ajouter l'adresse de notre redirect_uri
+* Creer une page web
+	* J'ai configure un serveur apache en local
+    * Comme l'adresse doit etre https et que je travaille en local, j'ai cree un certificat avec mkcert
