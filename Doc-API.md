@@ -70,6 +70,8 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
 * [Explication de la difference en app linking et deep linking](https://stackoverflow.com/questions/46169025/android-deep-links-and-app-links-confused)
 * [Docmentation du plugin utilise](https://pub.dev/packages/uni_links)
 * [Tuto youtube montrant une implentation](https://www.youtube.com/watch?v=FjCfIeE1-dU)
+* [Pour configurer le serveur apache](https://wiki.archlinux.org/title/Apache_HTTP_Server#Installation)
+* [Pour utiliser mkcert](https://blog.stephane-robert.info/post/homelab-certificats-https-ssl-mkcert/)
 
 ### Notes/etapes d'implementation
 
@@ -78,4 +80,5 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
     * ajouter l'adresse de notre redirect_uri
 * Creer une page web
 	* J'ai configure un serveur apache en local
-    * Comme l'adresse doit etre https et que je travaille en local, j'ai cree un certificat avec mkcert
+    * Comme l'adresse doit etre https et que je travaille en local, j'ai cree un CA et un certificat avec mkcert
+    * Je configure mon serveur apache pour autoriser ssl
