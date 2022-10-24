@@ -73,3 +73,5 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
 
 ### Notes/etapes d'implementation
 
+* Dans ```android/app/src/main/AndroidManifest.xml```
+	* ajouter le bout de code ```App Links``` fourni par le README du plugin
