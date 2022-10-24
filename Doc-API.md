@@ -94,8 +94,6 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
 ./gradlew signingReport
 ```
 
-Il y a eu un probleme de build de mon cote, j'ai donc :
-	
-    * Dans ```android/gradle/wrapper/gradle-wrapper.properties``` change le distributionUrl par .../gradle-6.7-all.zip
-    
-    * Dans ```android/build.gradle``` dans la section ```buildscript { dependencies { ``` change le classpath par ...gradle:4.1.0
+	* Il y a eu un probleme de build de mon cote, j'ai donc :
+    	* Dans ```android/gradle/wrapper/gradle-wrapper.properties``` change le distributionUrl par .../gradle-6.7-all.zip
+        * Dans ```android/build.gradle``` dans la section ```buildscript { dependencies { ``` change le classpath par ...gradle:4.1.0
