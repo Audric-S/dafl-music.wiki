@@ -54,5 +54,18 @@ Voici le shema propose par la documentation de l'API montrant toutes les etapes 
 ...
 
 
+### App Linking
 
+#### Presentation de l'outils
+
+Une fois que nous sommes sur la page de connection de Spotify, l'API utilise la ```redirect_uri``` (adresse web en https nous appartenant) que nous avons entree pour nous communiquer les attributs ```code``` et ```state``` qui seront necessaires pour les etapes suivantes. Une fois que nous sommes connecte nous sommes donc redirige dessus  avec une requete.
+
+Cette redirect_uri doit nous permettre de recuperer les 2 attributs, et que des que nous arrivons sur la page nous soyons redirige automatiquement sur l'appli.
+
+Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking```. J'ai choisi le app linking car contrairement a l'autre il ne necessite jamais de devoir choisir quelque choise, c'est exactement ce que l'on veut.
+
+#### Ressources utilisees
+
+
+#### Notes/etapes d'implementation
 
