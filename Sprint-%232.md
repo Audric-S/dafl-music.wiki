@@ -17,6 +17,7 @@
 
 ---
 ## Dorian
+* **Travail sur la modélisation de la base de données de notre projet :** J'ai modélisé la base de données de notre projet avec un MLD et un MCD. J'ai fait vérifié ces diagrammes par un prof de base de données (Mr. DELAGE). Avec cette modélisation on peux commencer à coder le SQL facilement.
 
 
 ---
