@@ -18,6 +18,7 @@
 * [MCD et MLD de DaflMusic](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/MCD-et-MLD-de-DaflMusic)
 
 # Documentation technique
+* [Backlog](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Backlog)
 
 * [Docker/PostgreSQL](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Doc-Docker%2FPostgres)
 
