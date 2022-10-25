@@ -89,7 +89,8 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
     * Dans ce repertoire creer un fichier ```applinks.json``` et ecrire le la configuration donnee par la doc app links
     	* Remplacer le package_name par celui du manifest
         * Remplacer le SHA 256 par celui du resultat de la requete, a executer dans le repertoire android ```./gradlew signingReport``` (cette commande de creer des "signatures" de notre application si elle n'a pas de Play App Signing, si elle en a un prefere keytool)
-	* Il y a eu un probleme de build de mon cote, j'ai donc :
-    	* Dans android/gradle/wrapper/gradle-wrapper.properties change le distributionUrl par .../gradle-6.7-all.zip
-        * Dans android/build.gradle dans la section buildscript { dependencies { change le classpath par ...gradle:4.1.0
-    * Apres le build se fait mais il y a une erreur : "Failed to read key AndroidDebugKey ...: Invalid keystore format"
+			* Il y a eu un probleme de build de mon cote, j'ai donc :
+    			* Dans android/gradle/wrapper/gradle-wrapper.properties change le distributionUrl par .../gradle-6.7-all.zip
+        		* Dans android/build.gradle dans la section buildscript { dependencies { change le classpath par ...gradle:4.1.0
+    		* Penser à installer le paquet gradle pour que ça fonctionne
+        
