@@ -2,9 +2,9 @@
 
 ### <u> Sprint 0 : </u>
 
-- [X] Recherche du **language** prochainement utilisé
+- [X] Recherche du **langage** prochainement utilisé
 
-- [X] Mis en place du **Backlog**
+- [X] Mise en place du **Backlog**
 
 - [X] **Initialisation** du repos Code#0
 
@@ -21,8 +21,8 @@
 Réalisation gestion projet :
 
 * - [X] WBS
-* - [X] Pertt temps
-* - [X] Pertt charges
+* - [X] Pert temps
+* - [X] Pert charges
 * - [X] Gantt
 
 
@@ -34,7 +34,7 @@ Réalisation gestion projet :
 - [ ] Authentification fonctionnelle (10h) -> récupérer informations saisi par utilisateur + écriture en BD
 - [ ] Gestion cryptage mdp (10h)
 - [ ] Lier compte Spotify -> Dafl (10h)
-- [ ] Vues (message + Page profil) (10h)
+- [x] Vues (message + Page profil) (10h)
 
 **/!\ Soutenance (10h)**
 
