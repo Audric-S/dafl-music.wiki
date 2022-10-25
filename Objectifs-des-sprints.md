@@ -20,10 +20,10 @@
 
 Réalisation gestion projet :
 
-* - [X] WBS
-* - [X] Pert temps
-* - [X] Pert charges
-* - [X] Gantt
+- [X] WBS
+- [X] Pert temps
+- [X] Pert charges
+- [X] Gantt
 
 
 ### <u> Sprint 2 : </u>
