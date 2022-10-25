@@ -19,6 +19,10 @@
 ## Dorian
 * **Travail sur la modélisation de la base de données de notre projet :** J'ai modélisé la base de données de notre projet avec un MLD et un MCD. J'ai fait vérifié ces diagrammes par un prof de base de données (Mr. DELAGE). Avec cette modélisation on peux commencer à coder le SQL facilement.
 
+* **Finalisation du backlog :** J'ai finalisé le backlog et completer les élements manquants pour pouvoor utiliser au mieu cet outil.
+
+* **Re-création du Kanban :** J'ai refait le Kanban avec de nouvelles colonnes et j'ai ajouté des étiquettes pour trier les tâches du Kanban en différentes catégories. La Kanban est maintenant constitué de 5 colonnes, la colonne 'Task', la colonne 'To Do', la colonne 'In Progress', la colonne 'To test and to confirm' et enfin la colonne 'Done'.
+
 
 ---
 ## Lucas
