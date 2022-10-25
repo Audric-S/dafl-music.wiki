@@ -9,7 +9,7 @@
 
 * [Sprint 1](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%231)
 
-* [sprint 2](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%232)
+* [Sprint 2](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%232)
 
 
 # Diagrammes
