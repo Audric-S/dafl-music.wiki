@@ -37,11 +37,11 @@ classDiagram
     }
     
     class Loader{
-    	+load() : User
+    	+load() * : User 
     }
     
     class Saver{
-    	+save(userToSave : User)
+    	+save(userToSave : User) *
     }
 
 	class Controller{
@@ -64,7 +64,9 @@ classDiagram
     class StubSaver{
     	+save(userToSave : User)
     }
-    
+    class DataBaseConnexion{
+    	+initConnexion()
+    }
     
     
     
@@ -76,6 +78,9 @@ classDiagram
     Controller -- Loader
     Controller -- Saver
 	Controller -- ApiManager
+    
+    DataBaseLoader -- DataBaseConnexion
+    DataBaseSaver -- DataBaseConnexion
     
 
     Loader <|-- DataBaseLoader
