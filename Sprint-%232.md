@@ -13,7 +13,14 @@
 ---
 ## Félix
 
-* **Travail sur l'implementation de l'API :** Comprehension du fonctionnement general de l'API, test du spotify_sdk pour une conclusion negative, premiere requetes http vers l'API, début authentification, début app linking.
+* **Travail sur l'implementation de l'API :** Comprehension du fonctionnement general de l'API, test du spotify_sdk pour une conclusion negative, premiere requetes http vers l'API, début authentification, début app linking. Voir la section du wiki associé qui est détaillé.
+
+* **Problème d'hébergement :** Pour l'API j'ai besoin d'un serveur web avec SSL qui héberge ma page web pour le redirect_uri. J'utilise celui de mon ordinateur portable en local mais cela n'est pas pratique du tout pour les raisons suivantes :
+	* je test l'appli depuis mon téléphone car l'émulateur rame trop, je ne peux donc pas utiliser localhost
+    * à chaque changement de réseaux, l'adresse IP de mon pc change
+    * chaque changement d'IP entraine la modification dans le code de la redirect_uri, l'ajout de l'adresse IP dans le dashboard Spotify, la recréation des certificats mkcert
+    
+    => c'est infernal
 
 * **Reorganisation des repertoires du repository :** Mise a jour des repertoires de facon plus propre, copie des fichiers dans les nouveaux repertoires, reecritures des noms des fichiers selon la convention, changements des paths dans le code.
 
