@@ -84,6 +84,7 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
 	* J'ai configure un serveur apache en local
     * Comme l'adresse doit etre https et que je travaille en local, j'ai cree un CA et un certificat avec mkcert
     * Je configure mon serveur apache pour autoriser ssl
+    * Il faut rendre mon certificat de confiance (CertPathValidatorException)
 * Creer les fichiers web
 	* Dans le repertoire racine de notre page web (pour moi /callback/0, creer un repertoire ```.well-known```
     * Dans ce repertoire creer un fichier ```applinks.json``` et ecrire le la configuration donnee par la doc app links
