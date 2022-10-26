@@ -26,4 +26,4 @@
 
 # Choix techniques
 
-* [Pourquoi LA bd)](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Choix-Bd)
+* [Pourquoi ce système de gestion de base de données](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Choix-Bd)
