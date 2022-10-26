@@ -28,10 +28,10 @@ Réalisation gestion projet :
 
 ### <u> Sprint 2 : </u>
 
-- [ ] Argumenter le choix de la base de données -> SQL/NoSql ainsi que le SGBD utilisé
-- [ ] Modifier les classes **Manager** -> Supprimer les manager inutile + renommer les classe manager en nom + explicite 
-- [ ] Refaire backlog (durée + prioriser sur 10)
-- [ ] Authentification fonctionnelle (10h) -> récupérer informations saisi par utilisateur + écriture en BD
+- [X] Argumenter le choix de la base de données -> SQL/NoSql ainsi que le SGBD utilisé
+- [X] Modifier les classes **Manager** -> Supprimer les manager inutile + renommer les classe manager en nom + explicite 
+- [X] Refaire backlog (durée + prioriser sur 10)
+- [X] Authentification fonctionnelle (10h) -> récupérer informations saisi par utilisateur + écriture en BD
 - [ ] Gestion cryptage mdp (10h)
 - [ ] Lier compte Spotify -> Dafl (10h)
 - [x] Vues (message + Page profil) (10h)
