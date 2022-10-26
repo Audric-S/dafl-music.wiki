@@ -23,3 +23,7 @@
 * [Docker/PostgreSQL](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Doc-Docker%2FPostgres)
 
 * [API Spotify](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Doc-API)
+
+# Choix techniques
+
+* [Pourquoi LA bd)(https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Choix-Bd)
