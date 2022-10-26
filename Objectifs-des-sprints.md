@@ -39,3 +39,11 @@ Réalisation gestion projet :
 **/!\ Soutenance (10h)**
 
 Reunion -> Mercredi 26 16h30
+
+### <u> Sprint 3 : </u>
+
+- [ ] Jusqu'a ID 12
+
+On voit, en gros on avance le plus possible.
+
+Reunion -> Mardi 15 novembre 10h30
