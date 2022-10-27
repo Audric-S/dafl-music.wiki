@@ -7,8 +7,6 @@
 
 ---
 
-### Explication du MCD :
-
 
 ---
 
