@@ -11,6 +11,8 @@
 
 * [Sprint 2](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Sprint-%232)
 
+* [Sprint 3](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/sprint-%233)
+
 
 # Diagrammes
 
