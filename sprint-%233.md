@@ -12,6 +12,7 @@
     * https://www.baeldung.com/java-dto-pattern
 	* https://developer.android.com/topic/architecture/data-layer
     * https://codewithandrea.com/articles/flutter-repository-pattern/
+    * https://infinum.com/handbook/android/project-architecture/mobile-app-architecture
 
 
 
