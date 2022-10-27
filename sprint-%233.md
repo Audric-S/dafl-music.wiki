@@ -3,11 +3,15 @@
 
 ## Audric
 
+* Github Mvc exemple : https://github.com/brianegan/flutter_architecture_samples/tree/master/mvc/lib/src
+
+
 * **Recherche sur un architecture de persistence:** Data Transfer object 
 
 	* https://martinfowler.com/eaaCatalog/dataTransferObject.html
     * https://www.baeldung.com/java-dto-pattern
-
+	* https://developer.android.com/topic/architecture/data-layer
+    * https://codewithandrea.com/articles/flutter-repository-pattern/
 
 
 
