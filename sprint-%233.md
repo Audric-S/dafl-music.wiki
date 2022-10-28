@@ -13,6 +13,7 @@
 	* https://developer.android.com/topic/architecture/data-layer
     * https://codewithandrea.com/articles/flutter-repository-pattern/
     * https://infinum.com/handbook/android/project-architecture/mobile-app-architecture
+    * https://rv26t.developpez.com/tutoriels/dotnet/c-sharp/data-transfert-object-partie1/#LII
 
 
 
