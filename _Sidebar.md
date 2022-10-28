@@ -26,6 +26,8 @@
 
 * [API Spotify](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Doc-API)
 
+* [Petit guide d'aide pour les DAFLDev](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Guide-pour-les-DAFLDev)
+
 # Choix techniques
 
 * [Pourquoi ce système de gestion de base de données](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Choix-Bd)
