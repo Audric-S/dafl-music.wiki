@@ -2,6 +2,10 @@
 
 *```dafl_project_flutter``` est le nom de notre projet Flutter.*
 
+Attention, penser la prochaine fois à mettre le nom du repertoire en minuscule et avec _.
+
+Pour l'implémentation de docker, le nom du repo pose problème sinon.
+
 ## Gestion de Git
 
 * Ceci est un **ordre** !
