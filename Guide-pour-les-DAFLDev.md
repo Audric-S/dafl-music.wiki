@@ -48,3 +48,14 @@ mon_repertoire
 | :- | :- |
 | Page de vue | ```p_ma_page.dart``` |
 | Page de widget | ```w_mon_widget.dart``` |
+
+
+## Logs base de données
+
+Pour se connecter à la base de données, il faut utiliser un fichier de logs.
+
+> Discord -> logs-bdd -> fichier logs.txt
+
+Mettre ce fichier à la racine du dossier **assets**.
+
+/!\ Il ne faut **JAMAIS** push ce fichier.
