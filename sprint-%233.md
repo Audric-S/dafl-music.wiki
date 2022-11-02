@@ -25,8 +25,7 @@
 ---
 ## Dorian
 
-* **Récupération des coordonnées satélites de l'utilisateur** J'ai écrit une fonction permettant de récupérer la longitude et la latitude de l'utilisateur à chaque ouverture de l'application. J'ai utilisé le module "geolocator" de Flutter pour récuperer ces informations.
-
+* **Récupération des coordonnées satélites de l'utilisateur** J'ai écrit une fonction permettant de récupérer la longitude et la latitude de l'utilisateur à chaque ouverture de l'application. J'ai utilisé le module "geolocator" de Flutter pour récuperer ces informations. La fonction renvoie une Tuple de 2 'double', qui correspondent à la latitude et à la longitude.
 
 ---
 ## Lucas
