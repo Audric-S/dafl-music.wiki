@@ -27,6 +27,8 @@
 
 * **Récupération des coordonnées satélites de l'utilisateur** J'ai écrit une fonction permettant de récupérer la longitude et la latitude de l'utilisateur à chaque ouverture de l'application. J'ai utilisé le module "geolocator" de Flutter pour récuperer ces informations. La fonction renvoie une Tuple de 2 'double', qui correspondent à la latitude et à la longitude.
 
+* **Codage d'une fonction en PHP qui retourne la distance entre deux coordonées GPS** J'ai codé une fonction PHP permettant de comparer les coordonées GPS de deux utilisateurs afin de retourner la distance en mètre entre ces deux points. J'explique comment la fonction marche dans une page explicative (pas encore écrite). J'ai aussi commencé à coder une fonction, toujours en PHP, renvoyant la liste des utilisateurs à moins de 100 mètres de l'utilisateur ciblé, mais il manque 75% de la fonction car j'attend de bien comprendre comment marche notre serveur Web de notre projet.
+
 ---
 ## Lucas
 
