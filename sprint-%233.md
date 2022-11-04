@@ -1,4 +1,4 @@
-# Sprint 2 : 14/10 - 26/10
+# Sprint 3 : 
 
 
 ## Audric
