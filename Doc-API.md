@@ -28,7 +28,7 @@ Voici le shema propose par la documentation de l'API montrant toutes les etapes 
 
 - [x] get client id 
 	* à créer et récup dans dashboard spotify
-- [ ] set effective redirect uri 
+- [x] set effective redirect uri 
 	* attention à bien mettre une uri https
     * à saisir sur dashboard
     * trouver moyen de récupérer les données envoyées par Spotify sur l'uri, et de retourner sur l'appli
@@ -37,7 +37,7 @@ Voici le shema propose par la documentation de l'API montrant toutes les etapes 
 - [ ] choose scopes
 	* déterminer nos besoins exact
 - [x] open login page in browser
-- [ ] get code and state
+- [x] get code and state
 
 #### Etape 2
 
