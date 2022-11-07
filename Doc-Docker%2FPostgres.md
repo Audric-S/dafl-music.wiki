@@ -90,4 +90,5 @@ Il n'existe pas de fonction qui à partir du texte haché, retourne le texte ori
 * https://pub.dev/packages/hash
 
 
+CREATE ROLE utilisateur NOSUPERUSER NOCREATEDB NOCREATEROLE INHERIT LOGIN;
 
