@@ -13,7 +13,7 @@ Ces lignes permettent d'autoriser l'application à demander l'autorisation. Une 
 
 ### IOS
 
-Sur IOS, la démarche est la même que celle pour Android, il faut seuelement modifier un autre fichier, qui s'appelle Info.plist. Dans ce fichier, il faut ajouter, à la fin du fichier avant les fermetures des balises \<dict> et \<plist>, les lignes qui suivent :
+Sur IOS, la démarche est la même que celle pour Android, il faut seuelement modifier un autre fichier, qui s'appelle Info.plist. Dans ce fichier, il faut ajouter, à la fin du fichier avant les fermetures des balises \<dict\> et \<plist\>, les lignes qui suivent :
 ```
  <key>NSLocationWhenInUseUsageDescription</key>
  <string>This app needs access to location when open.</string>
