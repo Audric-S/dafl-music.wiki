@@ -24,3 +24,11 @@ Sur IOS, la démarche est la même que celle pour Android, il faut seuelement mo
  <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
  <string>This app needs access to location when open and in the background.</string>
 ```
+Une fois ces lignes ajoutées, l'application peut demander à son utlisateur d'accorder l'accès à la localisation de son appareil.
+
+
+## Envoie des données sur un serveur Web
+
+### PHP
+
+Une fois ces coordonnées GPS récupérées, nous les envoyons sur un algorithme en PHP qui tourne sur un server Web. Cet algorithme permet de récuperer les données du code Flutter et de les envoyés sur PhpMyAdmin, un service web permettant de créer des bases de données et de les utiliser grâce à des scripts PHP. Sur cette base de données, nous envoyons l'ID de l'utilisateur qui a envoyé ses coordonnées, sa latitude et sa longitude. Une fois ces trois données stockées, un autre script PHP, executé par une fonction Flutter getData(), récupère ces données et les compare afin de renvoyer la distance en mètre en ces deux coordonées.
