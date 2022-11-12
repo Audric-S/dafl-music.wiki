@@ -28,6 +28,8 @@
 
 * [Petit guide d'aide pour les DAFLDev](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Guide-pour-les-DAFLDev)
 
+* [Localisation des utilisateurs et utilisation] (https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Localisation-des-utilisateurs-et-utilisation)
+
 # Choix techniques
 
 * [Pourquoi ce système de gestion de base de données](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Choix-Bd)
