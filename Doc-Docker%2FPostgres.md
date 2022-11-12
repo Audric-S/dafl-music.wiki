@@ -92,3 +92,5 @@ Il n'existe pas de fonction qui à partir du texte haché, retourne le texte ori
 
 CREATE ROLE utilisateur NOSUPERUSER NOCREATEDB NOCREATEROLE INHERIT LOGIN;
 
+https://www.postgresql.org/docs/current/app-initdb.html
+
