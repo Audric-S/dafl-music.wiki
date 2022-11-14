@@ -34,3 +34,4 @@
 ---
 ## Lucas
 
+* **Binding des pages** J'ai bindé les pages settings pour modifier le mot de passe et le nom d'utilisateur, j'ai aussi bindé la page principale en faisant une nouvelle classe 'Spots' qui est un lien entre un utilisateur et une musique. La page principale permet maintenant d'ajouter réelement les musiques dans la playlist. Le bouton message peut maintenant permettre a l'utilisateur d'écrire un message qui peut etre envoyer a un utilisateur (possible mais en attente de la base de données et de définir entre nous comment on va gerer la messagerie... package ou par nous meme). Enfin la page des messages permet maintenant d'écrire et envoyer un message en affichant bien a droite les messages venu du usercourant et a gauche celui de son interlocuteur ( reste encore une fois a voir entre nous comment on va gerer la messagerie).
