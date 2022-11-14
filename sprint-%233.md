@@ -6,17 +6,11 @@
 * Github Mvc exemple : https://github.com/brianegan/flutter_architecture_samples/tree/master/mvc/lib/src
 
 
-* **Recherche sur un architecture de persistence:** Data Transfer object 
+* **Mise en place de l'accès à la base de données:** J'ai codé les classes permettant à un utilisateur de se connecter. J'ai séparer cela en trois interfaces. Ces interfaces sont : **DatabaseConnexion** qui gère une connection à la base, **DatabaseSearcher** qui cherche si un utilisateur est dans la base, **DataBaseLoader** qui charge les données d'un utilisateur de la base. J'ai également créé une classe qui lit un fichier sur le télephone qui conctient les logs de connexion à la BD afin que les logs ne soient pas sur le repo.
 
-	* https://martinfowler.com/eaaCatalog/dataTransferObject.html
-    * https://www.baeldung.com/java-dto-pattern
-	* https://developer.android.com/topic/architecture/data-layer
-    * https://codewithandrea.com/articles/flutter-repository-pattern/
-    * https://infinum.com/handbook/android/project-architecture/mobile-app-architecture
-    * https://rv26t.developpez.com/tutoriels/dotnet/c-sharp/data-transfert-object-partie1/#LII
-    
-    * https://librecours.net/module/picasoft/run/pg01/exempleConfighba.xhtml
+* **Utilisation des notifications graphiques de Lucas:** J'ai utilisé les notification de Lucas pour montrer à l'utilisateur un problème de connexion (mot de passe incorrect, utilisateur déja existant...).
 
+* **Test sur un autre repo d'une Bd avec code#0:** J'ai mis en place une base de données postgres via docker sur code#0 afin de pouvoir l'utiliser sans laisser une machine allumée h24 chez moi. Nous pensons qu'il faudra prochainement mettre n place une API qui se chargera de la connexion à la BDD pour ne pas laisser les logs de connexion libre à l'utilisateur.
 
 
 ---
