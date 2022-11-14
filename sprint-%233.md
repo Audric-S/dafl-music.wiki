@@ -12,6 +12,8 @@
 
 * **Test sur un autre repo d'une Bd avec code#0:** J'ai mis en place une base de données postgres via docker sur code#0 afin de pouvoir l'utiliser sans laisser une machine allumée h24 chez moi. Nous pensons qu'il faudra prochainement mettre n place une API qui se chargera de la connexion à la BDD pour ne pas laisser les logs de connexion libre à l'utilisateur.
 
+* **Mise en place d'un MVC:** J'ai commencé à mettre e place le code en suivant un design MVC.
+
 
 ---
 ## Félix
