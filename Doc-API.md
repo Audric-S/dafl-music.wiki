@@ -95,3 +95,10 @@ Il existe 2 manieres de faire cela, le ```deep linking``` et le ```app linking``
         		* Dans android/build.gradle dans la section buildscript { dependencies { change le classpath par ...gradle:4.1.0
     		* Penser à installer le paquet gradle pour que ça fonctionne
         
+        
+        
+https://stackoverflow.com/questions/59911194/how-to-calculate-pckes-code-verifier/59913241#59913241
+
+https://community.spotify.com/t5/Spotify-for-Developers/Unable-to-use-PKCE-authorization-code-verifier-was-incorrect/td-p/5006416
+
+https://github.com/tobika/spotify-auth-PKCE-example/blob/main/public/main.js
