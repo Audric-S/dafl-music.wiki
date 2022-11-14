@@ -37,3 +37,5 @@
 * **Finalisation des pages** J'ai fini les interfaces de l'appli, il reste uniquement la page des préférences musicales qui nécessite l'API (arrive bientot).
 
 * **Début de reflection a propos de la messagerie** Nous commencons a reflechir sur comment faire pour réaliser la messagerie et mettre a jour une conversation quand un nouveau message nous est envoyé. Plusieurs possibilités, package stream de flutter, package dédié a des messageries, ou a la main ( solution envisagé car apporte des connaissances ) avec une base de données ...
+
+* ***Annexe: nouveau logo, et esthétique du depot***
