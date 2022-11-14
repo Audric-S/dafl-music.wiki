@@ -35,3 +35,5 @@
 * **notifications d'erreur et fonction de vérification input** J'ai fais des notifications personnalisés qui sont appelé grace a une fonction notamment pour avertir l'utilisateur d'une mauvaise entré ou d'une action qui c'est bien achevé ( modification mot de passe etc). Cette fonction a été utile notamment pour Audric afin de finaliser la connexion et l'inscription des utilisateurs en BDD.
 
 * **Finalisation des pages** J'ai fini les interfaces de l'appli, il reste uniquement la page des préférences musicales qui nécessite l'API (arrive bientot).
+
+* **Début de reflection a propos de la messagerie** Nous commencons a reflechir sur comment faire pour réaliser la messagerie et mettre a jour une conversation quand un nouveau message nous est envoyé. Plusieurs possibilités, package stream de flutter, package dédié a des messageries, ou a la main ( solution envisagé car apporte des connaissances ) avec une base de données ...
