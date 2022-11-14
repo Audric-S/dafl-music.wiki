@@ -8,7 +8,7 @@
 
 * **Utilisation des notifications graphiques de Lucas:** J'ai utilisé les notification de Lucas pour montrer à l'utilisateur un problème de connexion (mot de passe incorrect, utilisateur déja existant...).
 
-* **Test sur un autre repo d'une Bd containerisé sous docker avec code#0:** J'ai mis en place une base de données postgres via docker sur code#0 afin de pouvoir l'utiliser sans laisser une machine allumée h24 chez moi. Nous pensons qu'il faudra prochainement mettre n place une API qui se chargera de la connexion à la BDD pour ne pas laisser les logs de connexion libre à l'utilisateur.
+* **Test sur un autre repo d'une Bd containerisé sous docker avec code#0:** J'ai mis en place une base de données postgres via docker sur code#0 afin de pouvoir l'utiliser sans laisser une machine allumée h24 chez moi. Nous pensons qu'il faudra prochainement mettre n place une API qui se chargera de la connexion à la BDD pour ne pas laisser les logs de connexion libre à l'utilisateur. L'explication de la démarche de création de l'image et de son paramétrage sera bientôt disponible sur la page Docker/postgreSQL
 
 * **Mise en place d'un MVC:** J'ai commencé à mettre e place le code en suivant un design MVC.
 	* Github Mvc exemple : https://github.com/brianegan/flutter_architecture_samples/tree/master/mvc/lib/src
