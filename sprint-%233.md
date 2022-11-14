@@ -3,8 +3,6 @@
 
 ## Audric
 
-* Github Mvc exemple : https://github.com/brianegan/flutter_architecture_samples/tree/master/mvc/lib/src
-
 
 * **Mise en place de l'accès à la base de données:** J'ai codé les classes permettant à un utilisateur de se connecter. J'ai séparer cela en trois interfaces. Ces interfaces sont : **DatabaseConnexion** qui gère une connection à la base, **DatabaseSearcher** qui cherche si un utilisateur est dans la base, **DataBaseLoader** qui charge les données d'un utilisateur de la base. J'ai également créé une classe qui lit un fichier sur le télephone qui conctient les logs de connexion à la BD afin que les logs ne soient pas sur le repo.
 
@@ -13,6 +11,8 @@
 * **Test sur un autre repo d'une Bd avec code#0:** J'ai mis en place une base de données postgres via docker sur code#0 afin de pouvoir l'utiliser sans laisser une machine allumée h24 chez moi. Nous pensons qu'il faudra prochainement mettre n place une API qui se chargera de la connexion à la BDD pour ne pas laisser les logs de connexion libre à l'utilisateur.
 
 * **Mise en place d'un MVC:** J'ai commencé à mettre e place le code en suivant un design MVC.
+	* Github Mvc exemple : https://github.com/brianegan/flutter_architecture_samples/tree/master/mvc/lib/src
+
 
 
 ---
