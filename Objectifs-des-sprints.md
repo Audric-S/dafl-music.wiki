@@ -53,3 +53,15 @@ Reunion -> Mardi 15 novembre 10h30
 Réfléchir à des valeurs scientifiques pour durée, distance, ...
 
 S'expliquer les algos et se les critiquer pour les améliorer aux daily-meeting.
+
+32 h :
+
+- ID 4
+- ID 6
+
+Démo :
+
+- Like avec bdd
+- Voir ce qu'écoutent 2 téléphones proches
+
+Mardi 29 novembre 9h
