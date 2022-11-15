@@ -47,3 +47,9 @@ Reunion -> Mercredi 26 16h30
 On voit, en gros on avance le plus possible.
 
 Reunion -> Mardi 15 novembre 10h30
+
+### <u> Sprint 4 : </u>
+
+Réfléchir à des valeurs scientifiques pour durée, distance, ...
+
+S'expliquer les algos et se les critiquer pour les améliorer aux daily-meeting.
