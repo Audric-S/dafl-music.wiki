@@ -30,6 +30,8 @@
 
 * [Localisation des utilisateurs et utilisation](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Localisation-des-utilisateurs-et-utilisation)
 
+* [Doc Chat Server](https://codefirst.iut.uca.fr/git/DAFLDev/dafl_music/wiki/Doc-Chat-Server)
+
 # Choix techniques
 
 * [Pourquoi ce système de gestion de base de données](https://codefirst.iut.uca.fr/git/DAFLDev/DAFLMusic/wiki/Choix-Bd)
