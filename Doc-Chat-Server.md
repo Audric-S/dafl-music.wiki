@@ -23,7 +23,7 @@ Une fois établi, le canal de communication reste semi-ouvert. Le serveur peut s
 Forte utilisation de la batterie du téléphone 
 
 
-## Protocole mqtt :
+## Protocole MQTT :
 
 MQTT est un protocole de messagerie push-subscribe basé sur le protocole TCP/IP. Dans l’architecture MQTT, il existe deux types de systèmes : les clients et les brokers. Le broker est le serveur avec lequel les clients communiquent. Il reçoit les communications des clients et les retransmet à d’autres clients. Les clients ne communiquent pas directement entre eux, mais par l’intermédiaire du broker. Chaque client peut être soit éditeur, soit abonné, soit les deux.
 
