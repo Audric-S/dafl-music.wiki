@@ -79,4 +79,7 @@ Logiquement, un niveau de QoS plus élevé nécessite un échange plus important
 Un topic sera sous la forme messages/User1-User2. Un client s'abonnera aux topics comportants son nom d'utilisateur. Il recevra donc les données que l'autre utilisateur aura publié sur ce topic via l'intermédiaire du Broker. 
 
 
+## Notifications :
+
+### soon...
 
