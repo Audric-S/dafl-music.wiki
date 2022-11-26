@@ -18,6 +18,9 @@
 ---
 ## Félix
 
+* **Avancée de l'API** : J'ai finis décrire la moajorité des méthodes en lien avec l'API Spotify
+
+* **Mise en place de Drone et Sonar** : J'ai mis en place drone qui pour l'instant test si le build se fait et héberge la page web qui permet de récupérer certaines données nécessaires pour l'API de Spotify. Sonar permet de faire l'analyse de code. 
 
 
 ---
