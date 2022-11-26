@@ -16,7 +16,7 @@
 </p>
 Ce projet est un travail universitaire pour la deuxième année du B.U.T Informatique de Clermont-Ferrand. Il correspond au travail demandé pour la SAE 3.01, nous disposons de 480 heures théoriques pour le réaliser.
 
-<br><br><br>
+<br><br>
 
 
 <p align="center">
