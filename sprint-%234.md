@@ -21,3 +21,13 @@
 ---
 ## Lucas
 
+* **Notifications** : ajout de notifications d'ajout et de suppression des playlist
+
+* **Liaison model et vue** : j'ai lié les spots avec la vue principales ainsi que la page discovery avec la possibilité de changer l'ordre d'affichage
+
+* **futur builder** : Je me suis renseigné sur les futur builder qui permettent d'afficher quelque chose le temps que des données async parviennt a l'appli
+
+* **Signalement** : j'ai grace a une API ajouté le signalement d'un utilisateur par mail a une adresse privé a la DAFLteam
+
+* **Ajout bouton pour lire une musique d'un spot** : ajout d'un bouton qui, grace a l'implementation de felix peut lancer une musique sur l'application spotify.
+
